@@ -4,7 +4,7 @@ Dimensiones: 668 x 850 píxeles
 
 Dimensión mínima para ver el efecto: 11 x 11
 
-Threads óptimos: 1
+Threads óptimos: 1 _0.406 s_
 
 <img width="496" alt="Mario_Resultaods" src="https://user-images.githubusercontent.com/78612711/136640431-6afc8e43-e543-4fee-8e14-702b718ea634.PNG">
 
@@ -22,7 +22,7 @@ Dimensiones: 800 x 409 píxeles
 
 Dimensión mínima para ver el efecto: 9x9
 
-Threads óptimos: 1
+Threads óptimos: 1 _0.213 s_
 
 <img width="491" alt="1_Resultados" src="https://user-images.githubusercontent.com/78612711/136641045-a69553f2-79b3-4f27-a629-0266f42f96b7.PNG">
 
@@ -40,7 +40,7 @@ Dimensiones: 800 x 527 píxeles
 
 Dimensión mínima para ver el efecto: 15x15
 
-Threads óptimos: 1
+Threads óptimos: 1 _0.402 s_
 
 <img width="472" alt="2_Resultados" src="https://user-images.githubusercontent.com/78612711/136641243-bd1ba6cc-1761-441a-bd7a-6eaa12fc87f2.PNG">
 
@@ -58,7 +58,7 @@ Dimensiones: 800 x 477 píxeles
 
 Dimensión mínima para ver el efecto: 7x7
 
-Threads óptimos: 2
+Threads óptimos: 2 _0.347_
 
 <img width="483" alt="3_Resultados" src="https://user-images.githubusercontent.com/78612711/136641371-f202794d-b0e7-4665-8b2a-a9d2a4bb45b4.PNG">
 
