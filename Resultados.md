@@ -4,7 +4,9 @@ Dimensiones: 668 x 850 píxeles
 
 Dimensión mínima para ver el efecto: 11 x 11
 
-Threads óptimos:
+Threads óptimos: 1
+
+<img width="496" alt="Mario_Resultaods" src="https://user-images.githubusercontent.com/78612711/136640431-6afc8e43-e543-4fee-8e14-702b718ea634.PNG">
 
 * Imagen Original
 <img width="334" alt="Mario" src="https://user-images.githubusercontent.com/78612711/136639563-99fd730d-dac2-4b59-b264-848d21aa9f51.png">
